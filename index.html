@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vôlei Sem Limites</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <a href="https://wa.me/5511999999999" target="_blank" aria-label="WhatsApp" class="btn-whatsapp" title="Fale conosco no WhatsApp">
+    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/whatsapp.svg" alt="WhatsApp" style="width:32px; height:32px;" />
+  </a>
+
+  <!-- CHATBOT SIMPLES -->
+  <div id="chatbot" class="chatbot hidden">
+    <div class="chat-header">
+      <h3>Dúvidas?</h3>
+      <button id="closeChat" aria-label="Fechar chat">×</button>
+    </div>
+    <div class="chat-body">
+      <p><strong>Olá!</strong> Posso ajudar você a se inscrever ou tirar dúvidas.</p>
+      <p><em>Envie sua mensagem via WhatsApp pelo botão verde!</em></p>
+    </div>
+  </div>
+  <button id="openChat" class="btn-chat" aria-label="Abrir chat">💬</button>
+
+  <!-- NAVBAR COM LOGO E TÍTULO -->
+  <header>
+    <div class="container header-content">
+      <div class="logo-title">
+        <img
+          src="https://us.123rf.com/450wm/juliettsummertime/juliettsummertime1904/juliettsummertime190400040/122407973-web-line-icon-volleyball-vector-illustration-white-on-black-background-eps10.jpg"
+          alt="Logo Vôlei Sem Limites"
+          class="logo"
+        />
+        <h1>Vôlei Sem Limites</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#home" class="nav-link">Início</a></li>
+          <li><a href="#sobre" class="nav-link">Sobre</a></li>
+          <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+          <li><a href="#galeria" class="nav-link">Galeria</a></li>
+          <li><a href="#contato" class="nav-link">Fale Conosco</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero section reveal">
+    <div class="hero-text">
+      <h2>Bem-vindo ao Vôlei Sem Limites</h2>
+      <p>Paixão, superação e vitórias que não têm fronteiras.</p>
+      <a href="#contato" class="btn btn-primary">Fale Conosco</a>
+      
+    </div>
+  </section>
+<section id="mensagem-volei" class="section volei-message reveal">
+  <div class="container">
+    <h2>Descubra seu potencial e transforme sua vida através do vôlei!</h2>
+    <p>
+      O vôlei é muito mais que um esporte – é uma paixão que une pessoas, supera barreiras e constrói histórias de sucesso. No <strong>Vôlei Sem Limites</strong>, acreditamos que todos têm um talento único esperando para ser revelado, e aqui você encontra o ambiente perfeito para isso.
+    </p>
+    <p>
+      Seja você iniciante, alguém buscando um novo desafio ou um atleta que quer elevar seu nível, nosso projeto oferece treinamentos personalizados, acompanhamento profissional e uma comunidade acolhedora que celebra cada conquista junto com você. Aqui, o respeito, a disciplina e a superação são os pilares que nos motivam a ir sempre mais longe.
+    </p>
+    <p>
+      Participar do <strong>Vôlei Sem Limites</strong> significa fazer parte de uma família que valoriza o esforço, incentiva o crescimento e promove inclusão. Além de desenvolver suas habilidades no esporte, você vai construir amizades verdadeiras, melhorar sua saúde física e mental, e viver experiências que vão muito além das quadras.
+    </p>
+    <p>
+      Não importa a sua idade ou experiência — o vôlei é para todos que desejam se desafiar, crescer e se divertir em um ambiente seguro e inspirador. Venha descobrir o que você pode conquistar quando acredita em si mesmo e conta com uma equipe pronta para te apoiar em cada passo.
+    </p>
+    <p>
+      Estamos esperando por você para começar essa jornada de transformação. Faça parte do <strong>Vôlei Sem Limites</strong> e transforme sua paixão em vitórias!
+    </p>
+
+    <!-- Botão centralizado -->
+    <div class="center-btn">
+      <a href="#contato" class="btn btn-primary">Inscreva-se agora e junte-se a essa família vencedora!</a>
+    </div>
+  </div>
+</section>
+
+
+  <!-- SOBRE -->
+  <section id="sobre" class="section reveal">
+    <div class="container">
+      <h2>Sobre Nós</h2>
+      <p>Nós acreditamos que o vôlei pode romper barreiras. Formamos atletas e pessoas por meio do esporte, com foco em inclusão, disciplina e excelência.</p>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section id="depoimentos" class="section reveal">
+    <div class="container">
+      <h2>Depoimentos</h2>
+      <div class="testimonial-slider">
+        <div class="testimonial active">
+          <p>"O Vôlei Sem Limites mudou minha vida! Além do esporte, encontrei uma família."</p>
+          <span>– Ana Souza</span>
+        </div>
+        <div class="testimonial">
+          <p>"Treinos de alta qualidade e uma equipe que apoia em todos os momentos."</p>
+          <span>– Carlos Oliveira</span>
+        </div>
+        <div class="testimonial">
+          <p>"Recomendo para todos que querem evoluir no vôlei e na vida."</p>
+          <span>– Fernanda Lima</span>
+        </div>
+      </div>
+      <div class="testimonial-controls">
+        <button id="prevTestimonial" aria-label="Depoimento anterior">❮</button>
+        <button id="nextTestimonial" aria-label="Próximo depoimento">❯</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA COM SLIDER -->
+  <section id="galeria" class="section gallery reveal">
+    <div class="container">
+      <h2>Galeria</h2>
+      <div class="slider">
+        <div class="slide active">
+          <img src="https://s4.static.brasilescola.uol.com.br/be/2023/06/volei-londres-2012.jpg" alt="Jogadores de vôlei em quadra indoor" />
+        </div>
+        <div class="slide">
+          <img src="https://s2-ge.glbimg.com/6wr_Xo0DKwfOn_bsww5cRIMvWKk=/0x0:2048x1365/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/e/B/QW1xVCQJuLduH0gaBskg/53503620310-108cb61fbe-k.jpg" alt="Bola de vôlei na quadra de areia" />
+        </div>
+        <div class="slide">
+          <img src="https://s2-ge.glbimg.com/hHoVuMT8-C3udlDO8z1b_YrCu5Y=/0x0:800x533/1008x0/smart/filters:strip_icc()/s.glbimg.com/es/ge/f/original/2019/08/03/bruninho_memorial_wagner_2019.jpeg" alt="Jogador levantando bola no jogo de vôlei" />
+        </div>
+        <div class="slide">
+          <img src="https://blogpilates.com.br/wp-content/uploads/2017/10/Jogadores-de-V%C3%B4lei-CAPA.png" alt="Jogadora bloqueando bola de vôlei" />
+        </div>
+        <div class="slide">
+          <img src="https://cdn.folhape.com.br/upload/dn_arquivo/2021/06/393086-972415-brasil-x-eslovaania-2.jpg" alt="Time de vôlei em ação" />
+        </div>
+      </div>
+      <div class="controls">
+        <button id="prev" aria-label="Slide anterior">❮</button>
+        <button id="next" aria-label="Próximo slide">❯</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FALE CONOSCO -->
+  <section id="contato" class="section contact reveal">
+    <div class="container">
+      <h2>Quer fazer parte do Vôlei Sem Limites?</h2>
+      <p>Preencha o formulário abaixo e inscreva-se para treinos, campeonatos e muito mais!</p>
+      <form action="mailto:seuemail@dominio.com" method="POST" enctype="text/plain" class="contact-form">
+        <input type="text" name="nome" placeholder="Seu nome completo" required />
+        <input type="email" name="email" placeholder="Seu e-mail" required />
+        <textarea name="mensagem" placeholder="Conte um pouco sobre você" required></textarea>
+        <button type="submit" class="btn-contact">Quero me inscrever</button>
+      </form>
+      <div class="social">
+        <a href="https://instagram.com/seuinsta" target="_blank" aria-label="Siga nosso Instagram" rel="noopener">
+          <img src="https://cdn-icons-png.flaticon.com/512/87/87390.png" alt="Instagram" style="width:24px; height:24px;" />
+          Siga @seuinsta e fique por dentro das novidades!
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <p>&copy; 2025 Vôlei Sem Limites. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
